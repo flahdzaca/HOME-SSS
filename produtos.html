@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home S.S.S - Produtos</title>
+</head>
+<body>
+    <div class="cabecalho">
+        <div class="logo">
+           
+            <img src="logo.jpg" height="60"/>
+            
+        </div>
+        <div class="login">
+            <a href="criar.html">Sign Up</a> |
+            <a href="logar.html">Login</a>
+        </div>
+    </div>
+    <div class="botao">
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="sobre.html">Sobre</a>
+    </nav>
+    </div>
+        
+    </div>
+
+<section class="barra">
+        <div class="pesquisa">
+            <form action="/search" method="get">
+                <input type="text" placeholder="Pesquisar..." name="search">
+                <input type="submit" value="Buscar">
+            </form>
+        </div>
+    </section>
+
+     <section class="categoria">
+        <div class="categoria">
+            <h1>Câmeras</h1>
+            <p></p>
+        </div>
+        <section class="cameras">
+        <div class="cam">
+            <img src="cam1.jpg" alt="a">
+            <h2>CAMERA HIKVISION MINI DOME IP POE...</h2>
+            <p>R$ 1.131,35</p>
+        </div>
+        <div class="cam">
+            <img src="cam2.jpg" alt="a">
+            <h2>Câmera de Segurança Interna Wi-Fi SMBC1BS1...</h2>
+            <p>R$ 299,99</p>
+        </div>
+        <div class="cam">
+            <img src="cam3.jpg" alt="a">
+            <h2>positivo Smart Câmera Bateria Wi-Fi...</h2>
+            <p>R$ 599,90</p>
+    </section>
+    </section>
+      <section class="trancas">
+        <div class="categoria">
+            <h1>Trancas/fechaduras</h1>
+            <p></p>
+        </div>
+        <section class="trancas">
+        <div class="tran">
+            <img src="tran1.jpg" alt="a">
+            <h2>Smart Fechadura Wi-Fi De Sobrepor Positivo...</h2>
+            <p>R$ 669,48</p>
+        </div>
+        <div class="tran">
+            <img src="tran2.jpg" alt="a">
+            <h2>Fechadura Digital Sem Fio Agl Smart X</h2>
+            <p>R$ 1.529,20</p>
+        </div>
+        <div class="tran">
+            <img src="tran3.jpg" alt="a">
+            <h2>xiaomi Cadeado Inteligente Com Impressão Digital</h2>
+            <p>R$ 299,99</p>
+        </div>
+
+    </section>
+    </section>
+      <section class="alarmes">
+        <div class="categoria">
+            <h1>Alarmes</h1>
+            <p></p>
+        </div>
+        <section class="alarmes">
+        <div class="alarm">
+            <img src="alarm1.jpg" alt="a">
+            <h2>Sistema de Segurança Smart Intelbras ISS 1001</h2>
+            <p>R$ 1.100,00</p>
+        </div>
+        <div class="alarm">
+            <img src="alarm2.jpg" alt="a">
+            <h2>compatec Central de Alarme aw6 wifi</h2>
+            <p>R$ 417,50</p>
+        </div>
+        <div class="alarm">
+            <img src="alarm3.jpg" alt="a">
+            <h2>Central de Alarme Smartcloud 20 Jfl</h2>
+            <p>R$ 359,90</p>
+    </section>
+    </section>
+<footer>
+    <h4>© 2020 Home S.S.S.  Todos os direitos reservados.</h4>
+</footer>
+</body>
+</html>
+
+
+<style>
+
+body{
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(90deg,#033103, #0faa0f);
+   
+}
+
+.cabecalho{
+  display: flex;              
+  justify-content: space-between; 
+  align-items: center;        
+  padding: 5px 30px;  
+  background-color: #e7e7e5;        
+}
+
+.logo img {
+  height: 60px;              
+} 
+
+.login{
+    color: rgb(100, 100, 100);
+}
+
+.login a {
+  color: rgb(100, 100, 100);                
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 10px;           
+}
+
+.login a:hover {
+  color: #00f301;              
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #119411;
+}
+nav a {
+    color: #000000;
+    text-decoration: none;
+    padding: 10px 25px;
+    display: table;
+    font-size: 25px;
+}
+nav a:hover {
+    background-color: #00f301;
+}
+
+.barra {
+    text-align: center;
+    padding: 20px;
+    background-color: #0a3f0a;
+}
+.barra img {
+    width: 80%;
+    max-width: 1200px;
+    height: 100;
+    
+
+}
+.pesquisa {
+        text-align: center;
+        
+        
+        }
+        .pesquisa input[type=text] {
+            padding: 10px;
+            width: 500px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+        .pesquisa input[type=submit] {
+            padding: 10px 20px;
+            background-color: #119411;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        
+        }
+        .pesquisa input[type=submit]:hover {
+            background-color: #00f301;
+        
+}
+.cameras, .trancas, .alarmes {
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    background-color: #0e1d0e;
+    margin-top: -30px;
+}
+.cameras img, .trancas img, .alarmes img {
+    width: 80%;
+    max-width: 1200px;
+    height: auto;
+}
+.categoria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding: 20px;
+    background-color: #0e1d0e;
+}
+.cam, .tran, .alarm {
+    text-align: center;
+    flex: 1 1 300px;
+    margin: 15px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: white;
+ 
+}
+.cam img, .tran img, .alarm img {
+    width: 50%;
+    height: 200px;
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 10px;
+ 
+}
+
+footer{
+    flex-wrap: wrap;
+    justify-content: space-around;
+    display: flex;
+    text-align: center;
+    color: #119411;
+    background-color: #e7e7e5;
+}
+h1{
+    color: #ddd;
+
+    margin-left: 10px;
+}
+h2{
+    font-size: 20px;
+    
+}
+p{
+    font-size: 20px;
+}
+h5{
+    font-size: 15px;
+    line-height: 0;
+}
+</style>

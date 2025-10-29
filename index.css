@@ -1,0 +1,6 @@
+.cabecalho, .logo, .login{
+    display: grid;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}

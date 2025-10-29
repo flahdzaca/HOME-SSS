@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home S.S.S - Sign up</title>
+</head>
+<body>
+    <div class="cabecalho">
+        <div class="logo">
+            <img src="logo.jpg" height="60"/>
+
+        </div>
+        <div class="login">
+            <a href="criar.html">Sign Up</a> |
+            <a href="logar.html">Login</a>
+        </div>
+    </div>
+    <div class="botao">
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="sobre.html">Sobre</a>
+    </nav>
+    </div>
+
+    <div class="formulario">
+        <div class="texto">
+            <br>
+            <h4>Bem-vindo!</h4>
+            <h6>Preencha o formulário para concluir o cadastro.</h6>
+        </div>
+        <div class="lacuna">
+            <form action="/search" method="get">
+                <input type="text" placeholder="E-mail" name="email">
+            </form>
+            <br>
+            <form action="/search" method="get">
+                <input type="text" placeholder="Senha" name="senha">
+            </form>
+            <br>
+            <a href="">Cadastrar</a>
+        </div>
+        <div class="outro">
+            <h7>Já possui um cadastro?</h7>
+            <a href="logar.html">Entre aqui!</a>
+            <p></p>
+        </div>
+    </div>
+        
+    </div>
+
+
+<footer>
+    <h5>© 2020 Home S.S.S.  Todos os direitos reservados.</h5>
+</footer>
+</body>
+</html>
+
+<style>
+    body{
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    background: linear-gradient(90deg,#033103, #0faa0f);
+    }
+
+.cabecalho{
+  display: flex;              
+  justify-content: space-between; 
+  align-items: center;        
+  padding: 5px 30px;  
+  background-color: #e7e7e5;        
+}
+
+.logo img {
+  height: 60px;              
+} 
+
+.login{
+    color: rgb(100, 100, 100);
+}
+
+.login a {
+  color: rgb(100, 100, 100);                
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 10px;           
+}
+
+.login a:hover {
+  color: #00f301;    
+}
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #119411;
+}
+nav a {
+    color: #000000;
+    text-decoration: none;
+    padding: 10px 25px;
+    display: table;
+    font-size: 25px;
+}
+nav a:hover {
+    background-color: #00f301;
+}
+
+.formulario {
+    display: flex;            
+    flex-direction: column;   
+    align-items: center;
+    align-content: center;      
+    gap: 12px;                
+    background-color: #e7e7e5;
+    flex: 1 1 700px;
+    margin-left: 350px;
+    margin-right: 350px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 8px 9px #0ee00ec7;
+
+}
+.texto {
+    align-items: center;
+    text-align: center;
+}
+.lacuna{
+    align-items: center;
+    align-self: center;
+    display: center;
+}
+
+.lacuna a {
+    background-color: #115a1193;
+    color: #ececec;
+    border-radius: 15px;
+    text-decoration: none;
+    padding: 7px 20px;
+    display: table;
+    font-size: 25px;
+    font-size: 20px;
+}
+
+.lacuna a:hover {
+    background-color: #0b750bc5;
+}
+.outro a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 13px;
+}
+.outro a:hover {
+    color: #053a05;
+}
+
+footer{
+    flex-wrap: wrap;
+    justify-content: space-around;
+    display: flex;
+    text-align: center;
+    color: #119411;
+    background-color: white;
+}
+h4 {
+    font-size: 25px;
+    line-height: 0.8;
+}
+h5{
+    font-size: 15px;
+    line-height: 0;
+}
+h6{ 
+    font-size: 18px;
+    line-height: 0.2;
+}
+h7{
+    font-size: 13px;
+}
+</style>
